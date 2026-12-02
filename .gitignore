@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.coverage
+
+# Environments and IDEs
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+
+# Generated market data and results (keep directory placeholders)
+data/raw/*
+!data/raw/.gitkeep
+outputs/*
+!outputs/.gitkeep
+*.h5
+*.parquet
+*.keras
