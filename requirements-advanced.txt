@@ -1,5 +1,0 @@
--r requirements.txt
-numba>=0.58
-pyspark>=3.5
-pyarrow>=14
-tensorflow>=2.15
